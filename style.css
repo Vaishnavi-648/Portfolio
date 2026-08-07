@@ -3,4 +3,51 @@
     margin: 0;
     padding: 0;
 }
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
 
+.card{
+    width: 350px;
+    min-height: 600px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card p{
+    padding: 15px;
+    text-align: justify;
+    flex-grow: 1;
+    line-height: 1.6;
+}
+
+.btn-card{
+    margin: 15px;
+    padding: 12px;
+    border: none;
+    background-color: #8B4513;
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    
+    cursor: pointer;
+}
+
+.btn-card:hover{
+    background-color: #A0522D;
+}
